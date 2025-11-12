@@ -1,0 +1,168 @@
+=====================================
+HTML ELEMENTS REFERENCE DATA
+Sample Content for Table Tutorial
+=====================================
+
+This file contains sample data for students to use when building their HTML element reference table.
+Students can copy and paste this content into their table rows.
+
+NOTE: When adding to HTML, students need to use HTML entities for angle brackets:
+- Use &lt; for <
+- Use &gt; for >
+- Example: &lt;p&gt; instead of <p>
+
+=====================================
+15 COMMON HTML ELEMENTS
+=====================================
+
+Element: <p>
+Purpose: Paragraph text
+Example Use: Body copy, descriptions
+
+Element: <h1> through <h6>
+Purpose: Headings (h1 is largest, h6 is smallest)
+Example Use: Section titles, page hierarchy
+
+Element: <a>
+Purpose: Anchor/link to other pages or sections
+Example Use: Navigation, external links
+
+Element: <img>
+Purpose: Embed images
+Example Use: Photos, icons, diagrams
+
+Element: <ul>
+Purpose: Unordered (bulleted) list
+Example Use: Features, navigation menus
+
+Element: <ol>
+Purpose: Ordered (numbered) list
+Example Use: Steps, rankings, instructions
+
+Element: <div>
+Purpose: Generic container for grouping content
+Example Use: Layout sections, wrappers
+
+Element: <section>
+Purpose: Semantic section of related content
+Example Use: Article chapters, themed groups
+
+Element: <article>
+Purpose: Self-contained content
+Example Use: Blog posts, news articles
+
+Element: <nav>
+Purpose: Navigation links container
+Example Use: Site menu, pagination
+
+Element: <header>
+Purpose: Introductory content for a section
+Example Use: Page top, article headers
+
+Element: <footer>
+Purpose: Footer for a section or page
+Example Use: Copyright, contact info
+
+Element: <span>
+Purpose: Inline container for styling text
+Example Use: Highlighting words, icons
+
+Element: <strong>
+Purpose: Important text (bold)
+Example Use: Emphasis, warnings
+
+Element: <em>
+Purpose: Emphasized text (italic)
+Example Use: Stress, titles
+
+=====================================
+ADDITIONAL ELEMENTS (Optional)
+=====================================
+
+Element: <button>
+Purpose: Clickable button
+Example Use: Forms, actions, toggles
+
+Element: <input>
+Purpose: User input field
+Example Use: Forms, search bars
+
+Element: <form>
+Purpose: Container for form elements
+Example Use: Contact forms, login pages
+
+Element: <table>
+Purpose: Organize data in rows and columns
+Example Use: Schedules, pricing tables
+
+Element: <main>
+Purpose: Primary content of document
+Example Use: Main article area
+
+Element: <aside>
+Purpose: Tangentially related content
+Example Use: Sidebars, pull quotes
+
+Element: <figure>
+Purpose: Self-contained content with caption
+Example Use: Images with captions, diagrams
+
+Element: <figcaption>
+Purpose: Caption for figure element
+Example Use: Image descriptions
+
+Element: <video>
+Purpose: Embed video content
+Example Use: Tutorials, media players
+
+Element: <audio>
+Purpose: Embed audio content
+Example Use: Podcasts, music players
+
+Element: <code>
+Purpose: Display code snippets
+Example Use: Programming examples
+
+Element: <pre>
+Purpose: Preformatted text
+Example Use: Code blocks, ASCII art
+
+Element: <blockquote>
+Purpose: Extended quotations
+Example Use: Quotes, testimonials
+
+Element: <br>
+Purpose: Line break
+Example Use: Addresses, poems
+
+Element: <hr>
+Purpose: Thematic break (horizontal rule)
+Example Use: Section dividers
+
+=====================================
+HOW TO USE THIS CONTENT
+=====================================
+
+1. Copy the element data you want to include
+2. In your HTML table, create a new row with <tr>
+3. Add three <td> cells for: Element, Purpose, Example Use
+4. Remember to use HTML entities: &lt;p&gt; instead of <p>
+
+Example row:
+<tr>
+  <td>&lt;p&gt;</td>
+  <td>Paragraph text</td>
+  <td>Body copy, descriptions</td>
+</tr>
+
+=====================================
+TIPS FOR STUDENTS
+=====================================
+
+- Start with the first 15 elements (these are the most common)
+- You need at least 7 rows for your table
+- Group related elements together (e.g., all heading elements, all list elements)
+- Consider adding a row header with <th scope="row"> to categorize elements by type
+- Use the additional elements if you want to expand your reference table
+
+=====================================

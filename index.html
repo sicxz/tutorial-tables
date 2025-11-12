@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Interactive HTML Tables Tutorial — Element Reference Guide</title>
+  <link rel="stylesheet" href="tutorial-styles.css" />
+</head>
+<body>
+  <div class="tutorial-header">
+    <h1>Interactive HTML Tables Tutorial</h1>
+    <p>Build a Reference Table of Common HTML Elements</p>
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+      <span class="progress-text" id="progressText">0% Complete</span>
+    </div>
+  </div>
+
+  <div class="tutorial-container">
+    <!-- Left Column: Tutorial Steps (Scrollable) -->
+    <div class="tutorial-steps">
+      <!-- Tutorial Introduction -->
+      <section class="tutorial-intro">
+        <h2>What You'll Build</h2>
+        <p><strong>Goal:</strong> Create a reference table of common HTML elements while learning table structure, semantics, and styling. You'll build a usable reference artifact and understand when and why to use tables.</p>
+
+        <p><strong>What you'll learn:</strong></p>
+        <ul>
+          <li>Building basic table structure with <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, and <code>&lt;td&gt;</code></li>
+          <li>Adding semantic sections with <code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code></li>
+          <li>Using the <code>scope</code> attribute for accessibility</li>
+          <li>Styling tables with CSS for readability</li>
+          <li>Adding captions and advanced features</li>
+        </ul>
+      </section>
+
+      <!-- PART A: Table Skeleton -->
+      <section class="tutorial-section" id="part-a">
+        <div class="section-header">
+          <h2>Part A — Table Skeleton</h2>
+          <div class="section-progress">
+            <label class="checkbox-label">
+              <input type="checkbox" class="section-checkbox" data-step="a" />
+              <span>Mark as complete</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>A1) Understanding Table Structure</h3>
+          <p><strong>Goal:</strong> Build the basic structure of your HTML element reference table.</p>
+
+          <p>Tables organize information into rows and columns. Before you start coding, think about what you're organizing: element names, their purposes, and example contexts.</p>
+
+          <p><strong>📚 Research checkpoint:</strong> Read MDN: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics" target="_blank">HTML Table Basics</a> through the "Adding headers" section.</p>
+
+          <p><strong>Key concepts to understand:</strong></p>
+          <ul>
+            <li><code>&lt;table&gt;</code> — The container for your entire table</li>
+            <li><code>&lt;tr&gt;</code> — Table row (each row needs one)</li>
+            <li><code>&lt;th&gt;</code> — Table header cell (for column headers)</li>
+            <li><code>&lt;td&gt;</code> — Table data cell (for actual content)</li>
+          </ul>
+
+          <div class="tip-box">
+            <strong>💡 Think about it:</strong> What's the difference between <code>&lt;th&gt;</code> and <code>&lt;td&gt;</code>? Header cells tell you what the data means, while data cells contain the actual information.
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>A2) Build Your First Table</h3>
+          <p><strong>Your task:</strong> In the CodePen workspace on the right, create your table structure:</p>
+
+          <ol>
+            <li>Inside the <code>&lt;!-- START: Student work area --&gt;</code> comment, create a <code>&lt;table&gt;</code> element</li>
+            <li>Add three rows using <code>&lt;tr&gt;</code> (table row)</li>
+            <li>In the first row, create three header cells using <code>&lt;th&gt;</code> for: "Element", "Purpose", "Example Use"</li>
+            <li>In the next two rows, create three data cells using <code>&lt;td&gt;</code> for two HTML elements of your choice</li>
+          </ol>
+
+          <p><strong>Example structure:</strong></p>
+          <pre><code>&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Element&lt;/th&gt;
+    &lt;th&gt;Purpose&lt;/th&gt;
+    &lt;th&gt;Example Use&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&amp;lt;p&amp;gt;&lt;/td&gt;
+    &lt;td&gt;Paragraph text&lt;/td&gt;
+    &lt;td&gt;Body copy, descriptions&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&amp;lt;h1&amp;gt;&lt;/td&gt;
+    &lt;td&gt;Main heading&lt;/td&gt;
+    &lt;td&gt;Page title, section headers&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;</code></pre>
+
+          <div class="tip-box">
+            <strong>📝 Note about HTML entities:</strong> To display HTML tags like <code>&lt;p&gt;</code> in your table without the browser interpreting them as actual tags, use HTML entities: <code>&amp;lt;</code> for <code>&lt;</code> and <code>&amp;gt;</code> for <code>&gt;</code>
+          </div>
+
+          <button class="btn-toggle-solution" data-solution="solution-a2">💡 Show Hints</button>
+
+          <div class="solution-box hidden" id="solution-a2">
+            <h4>Hints:</h4>
+            <ul>
+              <li><strong>Table structure:</strong> Every row needs a <code>&lt;tr&gt;</code> tag. Inside each row, you add either <code>&lt;th&gt;</code> (for headers) or <code>&lt;td&gt;</code> (for data).</li>
+              <li><strong>First row:</strong> Should have three <code>&lt;th&gt;</code> tags with the column headers: "Element", "Purpose", "Example Use"</li>
+              <li><strong>Data rows:</strong> Each data row should have three <code>&lt;td&gt;</code> tags with information about one HTML element</li>
+              <li><strong>Displaying HTML tags:</strong> Use <code>&amp;lt;p&amp;gt;</code> instead of <code>&lt;p&gt;</code> to show the tag literally</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="checkpoint">
+          <h4>✅ Checkpoint A</h4>
+          <ul class="checklist">
+            <li><input type="checkbox" /> Table has at least 3 rows (1 header, 2 data)</li>
+            <li><input type="checkbox" /> First row uses <code>&lt;th&gt;</code> tags</li>
+            <li><input type="checkbox" /> Following rows use <code>&lt;td&gt;</code> tags</li>
+            <li><input type="checkbox" /> Table displays in the preview</li>
+          </ul>
+        </div>
+
+        <div class="reflection-card">
+          <h4>🤔 Reflect (2–3 sentences):</h4>
+          <p>In your own words: Why does HTML distinguish between header cells and data cells? What would happen if you used only <code>&lt;td&gt;</code> for everything?</p>
+          <textarea
+            class="reflection-input"
+            data-step="a"
+            placeholder="Write your reflection here..."
+            rows="4"></textarea>
+          <button class="btn-save-reflection" data-step="a">💾 Save Reflection</button>
+        </div>
+      </section>
+
+      <!-- PART B: Semantic Sections -->
+      <section class="tutorial-section" id="part-b">
+        <div class="section-header">
+          <h2>Part B — Semantic Sections</h2>
+          <div class="section-progress">
+            <label class="checkbox-label">
+              <input type="checkbox" class="section-checkbox" data-step="b" />
+              <span>Mark as complete</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>B1) Add <code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code></h3>
+          <p><strong>Goal:</strong> Add semantic structure with <code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code> to help browsers and assistive technology understand your table.</p>
+
+          <p>Right now your table works, but it's just a flat list of rows. Let's give it meaningful sections.</p>
+
+          <p><strong>📚 Research checkpoint:</strong> Read MDN: Continue through the <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/HTML_table_basics" target="_blank">HTML Table Basics</a> article (stop before "Allowing columns and rows to span").</p>
+
+          <p><strong>Your task:</strong></p>
+          <ol>
+            <li>Wrap your header row (the one with <code>&lt;th&gt;</code> tags) in <code>&lt;thead&gt;</code> tags</li>
+            <li>Wrap your data rows (the ones with <code>&lt;td&gt;</code> tags) in <code>&lt;tbody&gt;</code> tags</li>
+          </ol>
+
+          <p><strong>Your structure should now look like:</strong></p>
+          <pre><code>&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Element&lt;/th&gt;
+      &lt;th&gt;Purpose&lt;/th&gt;
+      &lt;th&gt;Example Use&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&amp;lt;p&amp;gt;&lt;/td&gt;
+      &lt;td&gt;Paragraph text&lt;/td&gt;
+      &lt;td&gt;Body copy, descriptions&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;!-- more rows here --&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</code></pre>
+
+          <div class="tip-box">
+            <strong>💡 Why does this matter?</strong> Separating headers from data helps screen readers understand your table structure. It also makes it easier to style different parts of the table separately with CSS.
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>B2) Add More Content</h3>
+          <p>Add 5-8 more rows to your <code>&lt;tbody&gt;</code> with additional HTML elements. Use the sample content provided below to fill your table quickly.</p>
+
+          <button class="btn-toggle-solution" data-solution="solution-b2">📄 Show Sample Content</button>
+
+          <div class="solution-box hidden" id="solution-b2">
+            <h4>Sample HTML Elements to Add:</h4>
+            <div style="max-height: 400px; overflow-y: auto; background: #f9f9f9; padding: 1rem; border-radius: 4px; margin-bottom: 1rem;">
+              <pre style="white-space: pre-wrap; font-family: monospace; font-size: 0.9em;">=====================================
+HTML ELEMENTS REFERENCE DATA
+=====================================
+
+Element: &lt;h1&gt; through &lt;h6&gt;
+Purpose: Headings (h1 is largest, h6 is smallest)
+Example Use: Section titles, page hierarchy
+
+Element: &lt;a&gt;
+Purpose: Anchor/link to other pages or sections
+Example Use: Navigation, external links
+
+Element: &lt;img&gt;
+Purpose: Embed images
+Example Use: Photos, icons, diagrams
+
+Element: &lt;ul&gt;
+Purpose: Unordered (bulleted) list
+Example Use: Features, navigation menus
+
+Element: &lt;ol&gt;
+Purpose: Ordered (numbered) list
+Example Use: Steps, rankings, instructions
+
+Element: &lt;div&gt;
+Purpose: Generic container for grouping content
+Example Use: Layout sections, wrappers
+
+Element: &lt;section&gt;
+Purpose: Semantic section of related content
+Example Use: Article chapters, themed groups
+
+Element: &lt;article&gt;
+Purpose: Self-contained content
+Example Use: Blog posts, news articles
+
+Element: &lt;nav&gt;
+Purpose: Navigation links container
+Example Use: Site menu, pagination
+
+Element: &lt;header&gt;
+Purpose: Introductory content for a section
+Example Use: Page top, article headers
+
+Element: &lt;footer&gt;
+Purpose: Footer for a section or page
+Example Use: Copyright, contact info
+
+Element: &lt;span&gt;
+Purpose: Inline container for styling text
+Example Use: Highlighting words, icons
+
+Element: &lt;strong&gt;
+Purpose: Important text (bold)
+Example Use: Emphasis, warnings
+
+Element: &lt;em&gt;
+Purpose: Emphasized text (italic)
+Example Use: Stress, titles
+
+Element: &lt;button&gt;
+Purpose: Clickable button
+Example Use: Forms, actions, toggles</pre>
+            </div>
+
+            <div class="tip-box">
+              <strong>📝 How to use:</strong> Copy the element data above and create a new <code>&lt;tr&gt;</code> row for each element. Remember to use <code>&lt;td&gt;</code> tags for data cells and HTML entities (<code>&amp;lt;</code> and <code>&amp;gt;</code>) to display the angle brackets.
+            </div>
+          </div>
+        </div>
+
+        <div class="checkpoint">
+          <h4>✅ Checkpoint B</h4>
+          <ul class="checklist">
+            <li><input type="checkbox" /> Table has <code>&lt;thead&gt;</code> wrapper around header row</li>
+            <li><input type="checkbox" /> Table has <code>&lt;tbody&gt;</code> wrapper around data rows</li>
+            <li><input type="checkbox" /> At least 7 total data rows in <code>&lt;tbody&gt;</code></li>
+          </ul>
+        </div>
+
+        <div class="reflection-card">
+          <h4>🤔 Reflect (2–3 sentences):</h4>
+          <p>Why might separating headers from data matter for accessibility or printing? What does a screen reader gain from this structure?</p>
+          <textarea
+            class="reflection-input"
+            data-step="b"
+            placeholder="Write your reflection here..."
+            rows="4"></textarea>
+          <button class="btn-save-reflection" data-step="b">💾 Save Reflection</button>
+        </div>
+      </section>
+
+      <!-- PART C: Scope and Context -->
+      <section class="tutorial-section" id="part-c">
+        <div class="section-header">
+          <h2>Part C — Scope and Context</h2>
+          <div class="section-progress">
+            <label class="checkbox-label">
+              <input type="checkbox" class="section-checkbox" data-step="c" />
+              <span>Mark as complete</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>C1) Add the <code>scope</code> Attribute</h3>
+          <p><strong>Goal:</strong> Use the <code>scope</code> attribute to explicitly tell assistive technology what each header describes.</p>
+
+          <p>Your headers are in <code>&lt;th&gt;</code> tags, which is good. But we can be even more explicit about what they describe.</p>
+
+          <p><strong>📚 Research checkpoint:</strong> Read MDN: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Table_accessibility" target="_blank">Advanced features and accessibility</a>.</p>
+
+          <p><strong>Your task:</strong> Add <code>scope="col"</code> to each <code>&lt;th&gt;</code> in your header row.</p>
+
+          <p><strong>Example:</strong></p>
+          <pre><code>&lt;thead&gt;
+  &lt;tr&gt;
+    &lt;th scope="col"&gt;Element&lt;/th&gt;
+    &lt;th scope="col"&gt;Purpose&lt;/th&gt;
+    &lt;th scope="col"&gt;Example Use&lt;/th&gt;
+  &lt;/tr&gt;
+&lt;/thead&gt;</code></pre>
+
+          <div class="tip-box">
+            <strong>💡 What does scope="col" mean?</strong> It tells screen readers "this header describes a column." There's also <code>scope="row"</code> for row headers. This helps people using assistive technology understand the relationship between headers and data.
+          </div>
+
+          <button class="btn-toggle-solution" data-solution="solution-c1">💡 Show Hints</button>
+
+          <div class="solution-box hidden" id="solution-c1">
+            <h4>Hints:</h4>
+            <ul>
+              <li><strong>Where to add it:</strong> Add <code>scope="col"</code> as an attribute inside each <code>&lt;th&gt;</code> tag in your <code>&lt;thead&gt;</code> section</li>
+              <li><strong>Syntax:</strong> <code>&lt;th scope="col"&gt;Header Text&lt;/th&gt;</code></li>
+              <li><strong>All headers need it:</strong> Make sure all three column headers (Element, Purpose, Example Use) have the scope attribute</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="checkpoint">
+          <h4>✅ Checkpoint C</h4>
+          <ul class="checklist">
+            <li><input type="checkbox" /> All column headers have <code>scope="col"</code></li>
+            <li><input type="checkbox" /> Table still displays correctly</li>
+          </ul>
+        </div>
+
+        <div class="reflection-card">
+          <h4>🤔 Reflect (2–3 sentences):</h4>
+          <p>How does <code>scope</code> help someone using a screen reader navigate your table? Try to imagine hearing this table read aloud.</p>
+          <textarea
+            class="reflection-input"
+            data-step="c"
+            placeholder="Write your reflection here..."
+            rows="4"></textarea>
+          <button class="btn-save-reflection" data-step="c">💾 Save Reflection</button>
+        </div>
+      </section>
+
+      <!-- PART D: Visual Styling -->
+      <section class="tutorial-section" id="part-d">
+        <div class="section-header">
+          <h2>Part D — Visual Styling</h2>
+          <div class="section-progress">
+            <label class="checkbox-label">
+              <input type="checkbox" class="section-checkbox" data-step="d" />
+              <span>Mark as complete</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>D1) Understanding Table Styling</h3>
+          <p><strong>Goal:</strong> Make your table readable and professional with CSS.</p>
+
+          <p>Unstyled tables are hard to scan. Let's add visual structure: borders, spacing, and alternating row colors.</p>
+
+          <p><strong>📚 Research checkpoint:</strong> Read MDN: <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics/Tables" target="_blank">Styling tables</a>.</p>
+
+          <p><strong>Key CSS properties you'll use:</strong></p>
+          <ul>
+            <li><code>border-collapse: collapse;</code> — Removes double borders between cells</li>
+            <li><code>border</code> — Adds borders to table, th, and td</li>
+            <li><code>padding</code> — Adds space inside cells</li>
+            <li><code>background-color</code> — Colors for headers and alternating rows</li>
+            <li><code>:nth-child(even)</code> or <code>:nth-child(odd)</code> — Selects alternating rows</li>
+          </ul>
+        </div>
+
+        <div class="step-card">
+          <h3>D2) Style Your Table</h3>
+          <p><strong>Your task:</strong> In the CSS panel of your CodePen, add styles to make your table readable. Replace the comment placeholders with actual CSS.</p>
+
+          <ol>
+            <li>Add <code>border-collapse: collapse;</code> and <code>width: 100%;</code> to your table</li>
+            <li>Add borders to <code>th</code> and <code>td</code> elements</li>
+            <li>Add padding to cells for breathing room</li>
+            <li>Style the header row with background color and bold text</li>
+            <li>Add alternating row colors (zebra striping)</li>
+          </ol>
+
+          <button class="btn-toggle-solution" data-solution="solution-d2">💡 Show Solution</button>
+
+          <div class="solution-box hidden" id="solution-d2">
+            <h4>CSS Solution:</h4>
+            <pre><code>/* Student table styles */
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 2rem 0;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+thead th {
+  background-color: #667eea;
+  color: white;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+tbody tr:hover {
+  background-color: #e0e7ff;
+}</code></pre>
+
+            <div class="tip-box">
+              <strong>📝 Customize it:</strong> Feel free to change colors! Try different shades for the header and row backgrounds to match your style.
+            </div>
+          </div>
+        </div>
+
+        <div class="checkpoint">
+          <h4>✅ Checkpoint D</h4>
+          <ul class="checklist">
+            <li><input type="checkbox" /> Table has visible borders</li>
+            <li><input type="checkbox" /> Cells have padding</li>
+            <li><input type="checkbox" /> Header row has distinct styling</li>
+            <li><input type="checkbox" /> Rows have alternating colors</li>
+            <li><input type="checkbox" /> No double borders (border-collapse working)</li>
+          </ul>
+        </div>
+
+        <div class="reflection-card">
+          <h4>🤔 Reflect (2–3 sentences):</h4>
+          <p>What makes a table easy to scan? Which styling choices had the biggest impact on readability?</p>
+          <textarea
+            class="reflection-input"
+            data-step="d"
+            placeholder="Write your reflection here..."
+            rows="4"></textarea>
+          <button class="btn-save-reflection" data-step="d">💾 Save Reflection</button>
+        </div>
+      </section>
+
+      <!-- PART E: Advanced Features (Stretch Goals) -->
+      <section class="tutorial-section" id="part-e">
+        <div class="section-header">
+          <h2>Part E — Stretch Goals</h2>
+          <div class="section-progress">
+            <label class="checkbox-label">
+              <input type="checkbox" class="section-checkbox" data-step="e" />
+              <span>Mark as complete</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>E1) Add a Caption</h3>
+          <p><strong>Goal:</strong> Add a caption and explore advanced features.</p>
+
+          <p><strong>Your task:</strong> Add a <code>&lt;caption&gt;</code> element as the first child of your <code>&lt;table&gt;</code> (right after the opening <code>&lt;table&gt;</code> tag).</p>
+
+          <p><strong>Example:</strong></p>
+          <pre><code>&lt;table&gt;
+  &lt;caption&gt;Common HTML Elements Reference&lt;/caption&gt;
+  &lt;thead&gt;
+    &lt;!-- ... --&gt;
+  &lt;/thead&gt;
+  &lt;!-- ... --&gt;
+&lt;/table&gt;</code></pre>
+
+          <p>Style your caption with CSS:</p>
+          <pre><code>caption {
+  caption-side: top;
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}</code></pre>
+
+          <div class="tip-box">
+            <strong>💡 Why captions matter:</strong> Captions provide context for your table. They're especially helpful for accessibility—screen readers announce the caption before reading the table content.
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>E2) Add a Footer (Optional)</h3>
+          <p>Add a <code>&lt;tfoot&gt;</code> with a note about your sources or last updated date.</p>
+
+          <p><strong>Example:</strong></p>
+          <pre><code>&lt;table&gt;
+  &lt;caption&gt;Common HTML Elements Reference&lt;/caption&gt;
+  &lt;thead&gt;...&lt;/thead&gt;
+  &lt;tbody&gt;...&lt;/tbody&gt;
+  &lt;tfoot&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;Source: MDN Web Docs, 2024&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tfoot&gt;
+&lt;/table&gt;</code></pre>
+
+          <div class="tip-box">
+            <strong>📝 Note about colspan:</strong> The <code>colspan="3"</code> attribute makes this cell span across all three columns. This is useful for footer notes that apply to the entire table.
+          </div>
+
+          <button class="btn-toggle-solution" data-solution="solution-e2">💡 Show Styling Hints</button>
+
+          <div class="solution-box hidden" id="solution-e2">
+            <h4>Footer Styling:</h4>
+            <pre><code>tfoot td {
+  background-color: #f1f5f9;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: #64748b;
+  text-align: center;
+}</code></pre>
+          </div>
+        </div>
+
+        <div class="step-card">
+          <h3>E3) Explore on Your Own</h3>
+          <p><strong>Continue experimenting in your CodePen:</strong></p>
+          <ul>
+            <li>Try adding more HTML elements to your reference table</li>
+            <li>Experiment with different color schemes</li>
+            <li>Add <code>:hover</code> effects for better interactivity</li>
+            <li>Research responsive table techniques — what happens when your table is wider than a mobile screen?</li>
+            <li>Try using <code>rowspan</code> to group related elements</li>
+          </ul>
+
+          <div class="tip-box">
+            <strong>💡 Challenge yourself:</strong> Can you categorize your elements? Try adding row headers with <code>scope="row"</code> to group elements by type (Text Elements, Structure Elements, Media Elements, etc.).
+          </div>
+        </div>
+
+        <div class="reflection-card">
+          <h4>🤔 Final Reflection (2–3 sentences):</h4>
+          <p>When should you use a table vs. a list? What kinds of data belong in tables?</p>
+          <textarea
+            class="reflection-input"
+            data-step="e"
+            placeholder="Write your reflection here..."
+            rows="4"></textarea>
+          <button class="btn-save-reflection" data-step="e">💾 Save Reflection</button>
+        </div>
+      </section>
+
+      <!-- PART F: Save Your Reflections -->
+      <section class="tutorial-section" id="part-f">
+        <div class="section-header">
+          <h2>Part F — Save Your Reflections</h2>
+        </div>
+
+        <div class="step-card">
+          <h3>F1) Copy reflections to your CodePen</h3>
+          <p>Save your reflections directly in your CodePen HTML so they're preserved with your work.</p>
+
+          <p><strong>📋 Steps:</strong></p>
+          <ol>
+            <li>Click the "Copy All Reflections" button below</li>
+            <li>Go to your CodePen HTML editor</li>
+            <li>Scroll to the very bottom of your HTML (after the closing <code>&lt;/table&gt;</code> tag)</li>
+            <li>Paste your reflections</li>
+            <li>Your reflections are now saved as an HTML comment in your code!</li>
+          </ol>
+
+          <div class="reflection-export" style="margin: 2rem 0;">
+            <button class="btn-primary" id="copyReflections">📋 Copy All Reflections</button>
+          </div>
+
+          <div class="tip-box">
+            <strong>💡 Why save reflections in HTML?</strong> By pasting them as an HTML comment at the bottom of your code, they're permanently saved with your project. When you submit your CodePen link, your instructor can view both your code and reflections in one place.
+          </div>
+        </div>
+      </section>
+
+      <!-- Submission Guide -->
+      <section class="tutorial-section" id="submission">
+        <h2>📤 Submission</h2>
+
+        <div class="step-card">
+          <h3>What to submit to Canvas</h3>
+          <ol>
+            <li><strong>Your CodePen link</strong> — Make sure your pen is saved and public</li>
+            <li>That's it! Your reflections are already in your HTML at the bottom</li>
+          </ol>
+
+          <div class="warning-box">
+            <strong>⚠️ Before submitting:</strong>
+            <ul>
+              <li>Verify your CodePen is saved (not showing "unsaved changes")</li>
+              <li>Test that your CodePen link opens correctly in a new browser tab</li>
+              <li>Confirm your reflections are pasted at the bottom of your HTML</li>
+              <li>Check that your table displays correctly with all styling</li>
+            </ul>
+          </div>
+
+          <div style="margin: 2rem 0;">
+            <button class="btn-secondary" id="clearProgress">🔄 Reset Progress</button>
+          </div>
+
+          <h3>Final Checklist</h3>
+          <ul class="checklist">
+            <li><input type="checkbox" /> Table has <code>&lt;thead&gt;</code> and <code>&lt;tbody&gt;</code> sections</li>
+            <li><input type="checkbox" /> Header cells use <code>&lt;th&gt;</code> with <code>scope="col"</code></li>
+            <li><input type="checkbox" /> At least 7 data rows with HTML elements</li>
+            <li><input type="checkbox" /> Table has borders, padding, and proper styling</li>
+            <li><input type="checkbox" /> Header row stands out visually</li>
+            <li><input type="checkbox" /> Rows have alternating colors for readability</li>
+            <li><input type="checkbox" /> Table has a caption (if you completed Part E)</li>
+            <li><input type="checkbox" /> All reflections are saved in your HTML</li>
+          </ul>
+
+          <h3>Grading Rubric (10 pts)</h3>
+          <ul>
+            <li><strong>3 pts</strong> — Table structure (correct use of table, thead, tbody, tr, th, td)</li>
+            <li><strong>2 pts</strong> — Semantic HTML (scope attributes, proper header/data distinction)</li>
+            <li><strong>3 pts</strong> — Visual styling (borders, padding, colors, readability)</li>
+            <li><strong>1 pt</strong> — Content completeness (at least 7 HTML elements with accurate descriptions)</li>
+            <li><strong>1 pt</strong> — Reflection quality (clear, specific, shows understanding)</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <!-- End Left Column -->
+
+    <!-- Right Column: CodePen Workspace (Sticky) -->
+    <div class="codepen-workspace">
+      <div class="codepen-sticky">
+        <h2>Your Workspace</h2>
+        <p class="codepen-hint">Code along as you follow the tutorial →</p>
+
+        <div class="codepen-embed">
+          <iframe
+            height="100%"
+            style="width: 100%;"
+            scrolling="no"
+            title="HTML Tables Tutorial Starter"
+            src="https://codepen.io/tmasingale/pen/dPMorOy"
+            frameborder="no"
+            loading="lazy"
+            allowtransparency="true"
+            allowfullscreen="true">
+          </iframe>
+        </div>
+      </div>
+    </div>
+    <!-- End Right Column -->
+  </div>
+  <!-- End Tutorial Container -->
+
+  <script src="tutorial.js"></script>
+</body>
+</html>
